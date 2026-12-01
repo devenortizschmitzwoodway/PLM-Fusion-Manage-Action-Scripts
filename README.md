@@ -1,7 +1,5 @@
 # PLM Fusion Manage Action Scripts
 
-A dump and scratchpad repo for server-side JavaScript scripts used in **Autodesk Fusion Manage** PLM workspaces, put together with help from Gemini.
-
 ## What This Is
 
 Mostly working drafts, prototypes, and snippets I've built while figuring out Fusion Manage scripting patterns. Some are wired up for specific workspace layouts and field IDs, others are just proofs of concept to test an idea before rolling anything out.
