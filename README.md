@@ -23,3 +23,4 @@ Mostly working drafts, prototypes, and snippets I've built while figuring out Fu
 
 * Double-check internal Field IDs and workflow transition Custom IDs before running any of these—copy-pasting raw IDs from one workspace to another will break fast.
 * Test in a sandbox or non-production record first, especially when touching locked states or live workflows.
+* I made this with Gemini, so expect it to be the most inefficient solution.
