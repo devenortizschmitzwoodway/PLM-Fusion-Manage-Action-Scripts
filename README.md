@@ -19,7 +19,6 @@ Mostly working drafts, prototypes, and snippets I've built while figuring out Fu
 
 * **Phase flow (`Type 1` → `Type 2` → `Type 5` / `Type 3`):** Project transitions drive document states across `Draft`, `Review`, and `Approved` as work moves from initial creation into reviews, between phases, and finally into a locked state.
 * **Rollbacks (`Type 4`):** The reverse of `Type 2` when something gets sent back to `Draft` for rework.
-* **Record relationships:** The lifecycle scripts tie Projects, Master Records (phase picklists, naming, character limits), and phase Design Documents (revisions and previous-version links) together.
 * **Grid sync (`Type 6`):** Stays local to item specs and `item.grid` rather than cross-phase document workflows, while respecting normal Grid lock behavior and letting manual rows sit alongside synced ones.
 
 ## Heads-Up
